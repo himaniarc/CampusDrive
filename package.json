@@ -1,0 +1,18 @@
+{
+  "name": "campusdrive",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Multi-tenant SaaS file vault for ABES Engineering College (Cloud Hackathon 2026 - Problem 3)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:backend": "npm --prefix backend run build",
+    "build:frontend": "npm --prefix frontend run build",
+    "build": "npm run build:backend && npm run build:frontend",
+    "test": "npm --prefix backend test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
